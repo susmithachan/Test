@@ -8,6 +8,7 @@ class Store1ApplicationTests {
 
 	@Test
 	void contextLoads() {
+		System.out.print("Hello app");
 	}
 
 }
